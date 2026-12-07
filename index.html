@@ -2260,12 +2260,7 @@ return {
       })))));
     return h('div', { class: 'wrap hero' },
       h('div', {},
-        h('p', { class: 'frase' }, h('span', { class: 'cuenta', 'data-n': D.todas.length, text: D.todas.length }), h('span', { class: 'de', html: `${D.todas.length === 1 ? 'solicitud' : 'solicitudes'} de capacitación grupal desde <b>${R.areas.length}</b> ${R.areas.length === 1 ? 'área' : 'áreas'}` })),
-        h('div', { class: 'datos' },
-          h('div', {}, h('b', { class: 'cuenta', 'data-n': R.cupo, text: U.nf.format(R.cupo) }), h('span', { text: 'cupos pedidos' })),
-          h('div', {}, h('b', { class: 'cuenta', 'data-n': R.semana, text: R.semana }), h('span', { text: 'últimos 7 días' })),
-          h('div', {}, h('b', { class: 'cuenta', 'data-n': D.hoy, text: D.hoy }), h('span', { text: 'llegaron hoy' })),
-          h('div', {}, h('b', { class: 'cuenta', 'data-n': R.graban, text: R.graban }), h('span', { text: 'aceptan grabación' })))),
+        h('p', { class: 'frase' }, h('span', { class: 'cuenta', 'data-n': D.todas.length, text: D.todas.length }), h('span', { class: 'de', html: `${D.todas.length === 1 ? 'solicitud' : 'solicitudes'} de capacitación grupal desde <b>${R.areas.length}</b> ${R.areas.length === 1 ? 'área' : 'áreas'}` }))),
       h('div', { class: 'mapa' },
         h('div', { class: 'mapa-cab' }, h('h2', { text: 'Cada cuadro es una solicitud, agrupada por área' }),
           h('div', { class: 'clave' }, h('span', { class: 'si' }, h('i'), 'Toque uno para verla completa'))),
