@@ -1,17 +1,19 @@
 # Seguimiento de la evaluación de desempeño y sondeos 2027
 
-El tablero tiene cuatro secciones que se cambian con el selector del encabezado (o con Alt+1, Alt+2, Alt+3 y Alt+4), con una transición animada:
+El tablero tiene cinco secciones que se cambian con el selector del encabezado (o con Alt+1 a Alt+5), con una transición animada:
 
 - **Evaluación de desempeño** (lo que se describe abajo).
 - **SST**: resultados del sondeo de formación en Seguridad y Salud en el Trabajo 2027 (listas SST_Personas y SST_Respuestas). Muestra el avance por persona y área, las categorías de riesgo con sus riesgos específicos, los temas pedidos, un podio de prioridades, los colaboradores por área, un mapa de días y jornadas y las observaciones.
 - **ELT**: resultados del sondeo de la Escuela de Liderazgo Transformador 2027 (listas ELT_Personas y ELT_Respuestas). Muestra el avance en un mapa horizontal que se desliza (rueda del mouse, arrastrando o con las flechas), las temáticas, un podio de habilidades, formatos y frecuencia, un cruce de franja y día, periodo, modalidad, la ELT 2026 y las sugerencias.
 - **Solicitudes**: solicitudes de capacitación grupal 2027 que llegan por la Power App (lista SCG_Solicitudes, formulario GEHU U-FT-120). Va en morado oscuro. Muestra cuántas solicitudes hay y de qué áreas, un cuadro por solicitud, solicitudes por área y por mes, equipos, espacios, grabación y duración, las actividades propuestas y a quién van dirigidas, y la lista completa con buscador. Cada solicitud abre con todo lo que respondieron. Tiene botones para descargar las solicitudes en CSV y una minipresentación (.pptx) con portada, cifras, áreas, logística y el listado; la presentación se arma en el navegador con PptxGenJS, que se descarga de jsDelivr la primera vez (con verificación de integridad).
 
+- **Mentorías**: solicitudes de mentoría 2026 que llegan por la Power App de mentorías (lista MEN_Solicitudes). Va en verde. Muestra las solicitudes por tipo (competencias, bienestar financiero o tecnológica), por dependencia y por mes, los mentores más elegidos, los temas, herramientas y competencias que piden, y la lista completa con buscador y descarga en CSV. No guarda cédulas.
+
 En SST y ELT cada persona puede responder varias veces. Por defecto cuenta su envío más reciente; el selector "Contar" permite usar todos. En prioridades y habilidades, el primer lugar vale 3 puntos, el segundo 2 y el tercero 1. Cada sección tiene la lista de quién respondió y quién falta, con botones para copiar correos o nombres de pendientes y para descargar las respuestas en CSV.
 
 Al entrar aparece una pantalla de carga corta con el patrón UN del brandbook de la universidad. El mismo patrón va de fondo detrás de los mapas y en la transición entre secciones (está extraído del brandbook 2024 y se dibuja como SVG dentro de `index.html`).
 
-El favorito *Cargar al tablero* lee las siete listas a la vez. Si la persona tenía el favorito anterior, debe reemplazarlo por el nuevo para que traiga también SST, ELT y las solicitudes. Si una lista de los sondeos no existe, el favorito la omite.
+El favorito *Cargar al tablero* lee las ocho listas a la vez. Si la persona tenía el favorito anterior, debe reemplazarlo por el nuevo para que traiga también SST, ELT y las solicitudes. Si una lista de los sondeos no existe, el favorito la omite.
 
 SST, ELT y Solicitudes van dentro de un Shadow DOM, al final de `index.html` (bloques `window.APPS.sst`, `window.APPS.elt` y `window.APPS.scg`), para que sus estilos no se mezclen con los de la evaluación. Usan la tipografía Montserrat.
 
